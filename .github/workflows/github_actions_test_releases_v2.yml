@@ -47,7 +47,7 @@ jobs:
 
       - name: Deploy to Azure Web App
         id: deploy-to-webapp
-        uses: azure/webapps-deploy@02a81bead70021f5284939794bcec79c271ab383 # v3.0.8
+        uses: azure/webapps-deploy@4acb5f50050259e7575353110adf9a5cd267a849 # releases/v2
         with:
           app-name: 'lwasv2-euap-dotnet-githubactionstest'
           slot-name: 'Production'
@@ -91,7 +91,7 @@ jobs:
       
       - name: 'Deploy to Azure Web App'
         id: deploy-to-webapp
-        uses: azure/webapps-deploy@02a81bead70021f5284939794bcec79c271ab383 # v3.0.8
+        uses: azure/webapps-deploy@4acb5f50050259e7575353110adf9a5cd267a849 # releases/v2
         with:
           app-name: 'lwasv2-euap-node-githubactions'
           slot-name: 'Production'
